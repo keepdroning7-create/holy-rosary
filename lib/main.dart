@@ -481,7 +481,48 @@ class HomeScreen extends StatelessWidget {
                     textAlign: TextAlign.center,
                     style: Theme.of(context).textTheme.bodyMedium,
                   ),
-                  const SizedBox(height: 28),
+                  const SizedBox(height: 20),
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 14),
+                    decoration: BoxDecoration(
+                      color: Colors.white,
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: kGold.withValues(alpha: 0.45)),
+                    ),
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        Text(
+                          '\u201CPray the Rosary every day, in order to '
+                          'obtain peace for the world and the end of the war.\u201D',
+                          textAlign: TextAlign.center,
+                          style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                                fontStyle: FontStyle.italic,
+                                fontSize: 16,
+                              ),
+                        ),
+                        const SizedBox(height: 8),
+                        Text(
+                          '\u2014 Our Lady of the Rosary, Fatima, 13 May 1917',
+                          textAlign: TextAlign.center,
+                          style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                                color: kAccent,
+                              ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 14),
+                  Text(
+                    'Each mystery pairs a Scripture passage from the '
+                    'Douay\u2013Rheims Bible (Challoner Revision) \u2014 the '
+                    'traditional English Catholic translation, published with '
+                    'the imprimatur of James Cardinal Gibbons, Archbishop of '
+                    'Baltimore (1899 edition).',
+                    textAlign: TextAlign.center,
+                    style: Theme.of(context).textTheme.bodyMedium,
+                  ),
+                  const SizedBox(height: 24),
                   Text(
                     'Choose the Mysteries',
                     textAlign: TextAlign.center,
